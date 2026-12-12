@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>ラフ×ラフ 8人タイプ診断（ファンメイド）</title>
+  <meta property="og:image" content="images/logo.png">
+  <meta name="description" content="36の質問に答えて、ラフ×ラフのメンバー8人のうち、誰のタイプに近いかを診断します。ファンが作った非公式の診断です。">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;700;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <!-- スタート画面 -->
+    <section id="screen-start" class="card screen active">
+      <h1 class="logo"><img src="images/logo.png" alt="ラフ×ラフ 8人タイプ診断"></h1>
+      <p class="eyebrow">WHO ARE YOU?</p>
+      <p class="lead">36の質問に直感で答えると、あなたの性格がラフ×ラフのメンバーの誰に近いかがわかります。</p>
+      <ul class="meta">
+        <li>質問数：36問</li>
+        <li>所要時間：約5分</li>
+      </ul>
+      <button class="btn" id="btn-start">診断をはじめる</button>
+      <div class="notice">
+        <p class="notice-title">ご注意ください</p>
+        <p><strong>この診断はファンが作った非公式のものです。ラフ×ラフ公式・運営・所属事務所とは一切関係ありません。</strong></p>
+        <p>診断結果はメンバー本人の性格を断定するものではなく、いちファンの勝手な見方をもとにした遊びです。</p>
+      </div>
+    </section>
+
+    <!-- 質問画面 -->
+    <section id="screen-quiz" class="screen">
+      <div class="progress"><div class="progress-bar" id="progress-bar"></div></div>
+      <p class="progress-text" id="progress-text"></p>
+      <div id="question-list"></div>
+      <div class="quiz-nav">
+        <button class="btn btn-ghost" id="btn-prev">もどる</button>
+        <button class="btn" id="btn-next" disabled>つぎへ</button>
+      </div>
+    </section>
+
+    <!-- 結果画面 -->
+    <section id="screen-result" class="screen">
+      <div class="card result-main" id="result-main"></div>
+      <div class="card" id="result-sub"></div>
+      <div class="card" id="result-chart"></div>
+      <div class="card" id="result-ranking"></div>
+      <div class="result-actions">
+        <a class="btn" id="btn-share" target="_blank" rel="noopener">Xでシェアする</a>
+        <button class="btn btn-ghost" id="btn-retry">もう一度診断する</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>この診断はファンが作った非公式のものです。ラフ×ラフ公式・運営・所属事務所とは一切関係ありません。</p>
+    <p>診断結果はメンバー本人の性格を断定するものではなく、いちファンの勝手な見方をもとにした遊びです。</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
