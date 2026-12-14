@@ -160,3 +160,5 @@ h3 { font-size: 17px; font-weight: 700; margin: 20px 0 6px; }
 .notice p:last-child { margin-bottom: 0; }
 .notice-title { color: var(--pink); font-weight: 900; text-align: center; font-size: 15px; }
 .notice strong { font-weight: 700; }
+
+#btn-share-top { margin-bottom: 20px; }

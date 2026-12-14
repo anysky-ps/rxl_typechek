@@ -154,9 +154,17 @@
         <span class="rank-val">${toPct(r.score)}%</span>
       </div>`).join("");
 
-    const text = `ラフ×ラフ 8人タイプ診断の結果は「${main.nick}タイプ」でした！（サブは${sub.nick}タイプ）\n#ラフラフ8人タイプ診断`;
+    const text = [
+      `ラフ×ラフ 8人タイプ診断の結果は「${main.nick}タイプ」でした！`,
+      `【${main.label}】${main.catch}`,
+      `サブタイプは「${sub.nick}タイプ」（${sub.label}）。`,
+      "",
+      "#ラフラフ性格診断",
+    ].join("\n");
     const url = location.href.split("#")[0].split("?")[0];
-    $("btn-share").href = `https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`;
+    const share = `https://x.com/intent/post?text=${encodeURIComponent(text)}&url=${encodeURIComponent(url)}`;
+    $("btn-share").href = share;
+    $("btn-share-top").href = share;
 
     show("screen-result");
   }
